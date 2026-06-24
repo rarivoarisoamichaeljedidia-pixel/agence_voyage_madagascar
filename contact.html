@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nos_Contacts</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header>
+
+        <div class="entete">
+            <h1>MADAGASCAR AGENCY & TRANSPARENCY</h1>
+        </div>
+        <div class="bouton"></div>
+        <nav>
+            <ul class="menu">
+                <ol><a href="./index.html">Accueil</a></ol>
+                <ol><a href="./voyages.html">Voyages</a></ol>
+                <ol><a href="./conseils.html">Conseils</a></ol>
+                <ol><a href="./garanties.html">Garanties</a></ol>
+                <ol><a href="./contact.html">Contacts</a></ol>
+            </ul>
+        </nav>
+        
+    </header>
+    <section class="contacts" id="Contact">
+        
+        <div class="contacter">
+            <h1>Nos Contacts</h1>
+            <div class="part6">
+                <hr width="20%" size="5" margin="10px">
+                <div class="sous1part6">
+                    <p>Veuillez nous contacter pour plus d'information et nous donnez quelques reactions de votre part;</p><br>
+                    <span><img src="./photo_icons/courrier.png" alt="#">madagascaragency@gmail.com</span><br>
+                    <span><img src="./photo_icons/appel.png" alt="#">034 95 828 39 / 033 11 786 12</span><br>
+                    <span><img src="./photo_icons/instagram.png" alt="#">MadagascarAgency&Transparency</span><br>
+                    <span><img src="./photo_icons/facebook.png" alt="#">Madagascar Agency & Transparency</span><br>
+                </div>
+                <br>
+                <br>
+                <div class="partenariat">
+                    Decouvrez nos agences locales amies
+                </div>
+                <div class="photo-partenariat"><img src="./partenariat.jpg" alt=""></div>
+            </div>
+        </div>
+        
+    </section>
+    <footer>
+        Copyright Mika - tous droits reserves @ l'agence internationale de Madagascar 
+    </footer>
+    <script>
+        var bouton = document.getElementById('btnEnvoyer');
+        bouton.addEventListener('click', function(){
+            alert('votre demande est envoye');
+        });
+    </script>
+
+    <script>
+        var bouton = document.querySelector('.bouton')
+        var menu = document.querySelector('.menu')
+        
+        bouton.onclick = function(){
+            bouton.classList.toggle('active');
+            menu.classList.toggle('active');
+        }     
+    </script>
+</body>
+</html>

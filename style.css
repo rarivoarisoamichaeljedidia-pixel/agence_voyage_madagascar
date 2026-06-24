@@ -1,0 +1,1119 @@
+ @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap');
+
+*{ 
+    box-sizing: border-box; 
+    font-family: "Dancing Script", cursive;
+}
+
+body {
+    background: linear-gradient(90deg, rgb(54, 70, 158), rgb(208, 189, 92));
+    margin: 0;
+    padding: 0;
+}
+
+.ligne {
+    width: 100%;
+    size: 5;
+    color: #000;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 15%;
+    box-shadow: rgba(0,0,0,0.1) 0 0 10px;
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+    background: linear-gradient(360deg,  black ,rgb(80, 31, 31) );
+    height: 15%;
+    color: #fff;
+}
+
+.entete {
+    margin: -10px -5px;
+    text-align: center;
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    text-shadow: white 10px;
+}
+
+ul li {
+    margin: 0 30px;
+}
+
+a {
+    text-decoration: 0;
+    color: white;
+    font-weight: bold;
+    padding: 5px;
+    transition: 0.5s;
+    border-radius: 6px;
+}
+
+a:hover {
+    background-color: #fff;
+    color: black;
+} 
+
+.accueil {
+    background-image: url(./menu.jpg);
+    background-size: cover;
+    height: auto;
+    padding: 120px;
+}
+
+.part1 {
+    width: 100%;
+}
+
+.sous1part1 {
+    color: #000;
+    text-align: center;
+}
+
+.sous2part1 {
+    width: 400px;
+    height: auto;  
+    margin: auto;
+    justify-content: center;
+} 
+
+.form-container{
+    max-width: 450px;
+    margin: auto;
+    padding: 10px;
+    justify-content: center;
+    height: auto;
+}
+
+.formulaire {
+    border-color: black;
+    border-radius: 10px;
+    border-width: 1px;
+    background-color: rgb(80, 31, 31);
+    color: #fff;
+}
+
+.btn {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    gap: 10px;
+}
+
+.btn input {
+    width: 200px;
+    height: 30px;
+}
+
+label {
+    text-align: left;
+}
+
+input {
+    width: 100%;
+    padding: 6px;
+    margin-top: 5px;
+    box-sizing: border-box;
+}
+
+.part2 h1 {
+    color: #000;
+}
+.part2 {
+    color: #333;
+    text-align: center;
+}
+
+button {
+    background-color: #55180d; 
+    color:white;
+    border-radius: 20px;
+    margin-top: 10px;
+    margin-left: 140px;
+    transition: transform 1s ease;
+    cursor: pointer;
+    width: 100px;
+    height: 50px;
+}
+
+button:hover{
+    transform: scale(120%);
+    color: rgb(191, 227, 81);
+}
+
+.nosvoyages {
+    padding: 150px 0;
+}
+
+.container {
+    width: 100%;
+    max-width: 1300px;
+    margin: 0 auto;
+    position: relative;
+}
+
+
+.carousel-wrapper {
+    max-width: 1100px;
+    margin: 0 auto;
+    position: relative;
+    padding: 20px 10px;
+}
+
+
+.carousel-container {
+    overflow: hidden;
+    border-radius: 24px;
+}
+
+.carousel-track {
+    display: flex;
+    transition: transform 0.4s ease-in-out;
+    gap: 30px;
+}
+
+
+.cart {
+    flex: 0 0 calc(100% - 0px); 
+    background: #ffffff;
+    border-radius: 24px;
+    box-shadow: 0 20px 35px -12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.cart:hover {
+    transform: translateY(-10px);
+}
+
+.cart-image {
+    width: 100%;
+    height: 220px;
+    overflow: hidden;
+    background: #e2e8f0;
+    border-radius: 24px 24px 0 0;
+}
+
+.cart-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s;
+}
+
+.cart:hover .cart-image img {
+    transform: scale(1.02);
+}
+
+.cart-content {
+    display: flex;
+    flex-direction: column;
+    padding: 20px 22px 24px;
+    flex: 1;
+}
+
+.card-title {
+    font-size: 1.55rem;
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 12px;
+}
+
+.cart-content p {
+    color: #334155;
+    font-size: 0.95rem;
+    line-height: 1.45;
+    margin-bottom: 20px;
+}
+
+.cart-footer {
+    margin-top: auto;
+}
+
+.cart-footer a {
+    display: inline-flex;
+    background-color: #718096;
+    color: #000000;
+    padding: 10px 20px;
+    border-radius: 40px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.25s;
+}
+
+.cart-footer a:hover {
+    background-color: #000000;
+    color: #ffffff;
+    transform: translateX(4px);
+}
+
+
+.nav-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 44px;
+    height: 44px;
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(10px);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: all 0.2s;
+    z-index: 10;
+    font-size: 24px;
+    font-weight: bold;
+    color: #1e293b;
+    user-select: none;
+}
+
+.nav-btn:hover {
+    background: #ffffff;
+    transform: translateY(-50%) scale(1.05);
+    color: #000;
+}
+
+.btn-prev {
+    left: -100px;
+}
+
+.btn-next {
+    right: -100px;
+}
+
+
+.pagination {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    background: #cbd5e1;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.dot.active {
+    background: #1e293b;
+    width: 24px;
+    border-radius: 8px;
+}
+
+
+@media (min-width: 640px) {
+    .cart {
+        flex: 0 0 calc((100% - 30px) / 2);
+    }
+}
+
+@media (min-width: 1024px) {
+    .cart {
+        flex: 0 0 calc((100% - 60px) / 3);
+    }
+}
+
+@media (max-width: 639px) {
+    .carousel-track {
+        gap: 20px;
+    }
+    .cart {
+        flex: 0 0 100%;
+    }
+    .btn-prev { left: -5px; }
+    .btn-next { right: -5px; }
+    .nav-btn { width: 36px; height: 36px; font-size: 18px; }
+}
+
+.conseils {
+    height: auto;
+    margin: auto;
+    padding: auto;
+}
+
+.part3 {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    border: 1px;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.souspart3 h2 {
+    text-align: center;
+    color: #333;
+}
+
+
+.part4 {
+    color: #333;
+    text-align: center;
+}
+
+.sous1part4 {
+    color: black;
+    padding: 150px 0;
+}
+
+
+.sous2part4 {
+    margin-top: -100px;
+    animation: fadeBg 2s forwards;
+}
+
+
+@keyframes fadeBg {
+    0% { opacity : 0; transform: translateX(100px);}
+    100% { opacity : 1; transform: translateX(0);}
+    
+}
+
+.sous2part4 img {
+    margin-right: 40px;
+    height: 280px;
+    width: 400px;
+}
+
+.sous3part4 {
+    margin-top: 100px;
+    margin-bottom: 250px;
+    animation: fadeUp 4s forwards;
+}
+
+@keyframes fadeUp {
+    0% { opacity : 0; transform: translateX(-100px);}
+    100% { opacity : 1; transform: translateX(0);}
+}
+
+.sous3part4 img {
+    margin-left: 40px;
+    height: 280px;
+    width: 400px;
+}
+
+.garanties{
+    padding: 150px 0;
+}
+
+.part5 {
+    width: 100%;
+    height: 100%;
+    border-radius: 12px;
+    padding: 0;
+}
+
+.part5 h1 {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+table {
+    width: 80%;
+    border-collapse: collapse;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 50px 5px;
+}
+
+td {
+    padding: 40px 20px;
+    text-align: center;
+    border: 1px solid white;
+    font-size: 1.2rem;
+    color: white;
+    background-color: rgb(80, 31, 31);
+    transition: all 0.3s ease;
+}
+
+tr img {
+    height: 50px;
+    width: 50px;
+    margin: 30px 20px;
+}
+
+td:hover{
+    background: white;
+    color: black;
+    transform: scale(1.02);
+    cursor: pointer;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+td {
+    animation: fadeIn 0.5s ease forwards;
+    opacity: 0;
+}
+
+td:nth-child(1) {animation-delay: 0.1s;}
+td:nth-child(2) {animation-delay: 0.2s;}
+tr:nth-child(2) td:nth-child(1) {animation-delay: 0.3s;}
+tr:nth-child(2) td:nth-child(2) {animation-delay: 0.4s;}
+
+.card {
+    background: white;
+    margin-top: 40px;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 50px;
+    padding: 30px 40px;
+    text-align: center;
+    max-width: 300px;
+    width: 100%;
+    height: 280px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+    animation: fadeInUp 0.6s ease-out;
+}
+
+.card h2 {
+    color: #333;
+    font-size: 1.8rem;
+    font-weight: 600;
+    margin-top: -10px;
+}
+
+.note {
+    font-size: 3rem;
+    font-weight: bold;
+    color: #2d3748;
+}
+
+.note span {
+    font-size: 2rem;
+    color: #718096;
+}
+
+.etoiles {
+    margin-bottom: 20px;
+}
+
+.etoile {
+    font-size: 2.5rem;
+    color: #fbbf24;
+    letter-spacing: 5px;
+}
+
+.avis {
+    font-size: 1.1rem;
+    margin-top: -30px;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.contacts {
+    padding: 150px 0;
+}
+.contacts p, h1 {
+    text-align: center;
+}
+
+.sous1part6 img {
+    border: 10px;
+    height: 30px;
+    width: 30px;
+}
+.sous1part6 span {
+    display: flex;
+    justify-content: center;
+}
+.profil {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 20px 10px;
+}
+.partenariat {
+    text-align: center;
+}
+
+.photo-partenariat img {
+    width: 600px;
+    border-radius: 5px;
+    box-shadow: rgba(0,0,0,0.1);
+    margin: auto 450px;
+    padding: 5px;
+}
+
+footer {
+    border: #000;
+    background: linear-gradient(360deg,  black ,rgb(80, 31, 31) );
+    color: white;
+    text-align: center;
+    height: 150px;
+    bottom: 0;
+    padding-top: 60px;
+}
+
+@media  screen and (max-width: 1024px) {
+    header {
+        padding: 10px 20px;
+        height: 25%;
+        margin-left: -100px;
+        width: 100%;
+    }
+    .ligne {
+        bottom: 30px;
+        width: 100%;
+        size: 5;
+        color: #000;
+    }
+    .entete  h1 {
+        font-size: 1.2rem;
+    }
+    input {
+        font-size: 0.7rem;
+    }
+    .part1 {
+        height: 505px;
+        width: 100%;
+        text-align: center;
+        font-size: 1.6rem;
+    }
+    .sous2part1 {
+        font-size: 0.8rem;
+        width: 250px;
+        height: 200px;
+    }
+    .part2 h1 {
+        font-size: 2rem;
+    }
+    
+    .part4 {
+        font-size: 1rem;
+        margin: 10px;
+        padding: 10px;
+        gap: 2px;
+    }
+    .sous1part4 h1 {
+        font-size: 2rem;
+    }
+    .sous2part4 {
+        margin-top: -150px;
+        text-align: start left;
+    }
+    .sous2part4 img{
+        margin: 10px;
+    }
+    .ligne-transition {
+        width: 60%;
+        margin-top: -110px;
+    }
+    .sous3part4 img{
+        margin: 10px;
+    }
+    .part5 {
+        padding: 20px;
+    }
+    td {
+        padding: 30px 20px;
+        font-size: 0.9rem;
+    }
+    .card {
+        margin: 70px 90px;
+        padding: 30px 20px;
+        height: 300px;
+        width: 300px;
+    }
+    .card h2 {
+        font-size: 1.4rem;
+    }
+    .note {
+         font-size: 1rem;
+    }
+    .etoile {
+        font-size: 1.8rem;
+    }
+}
+@media  screen and (max-width: 950px) {
+    .ligne {
+        bottom: 30px;
+        width: 100%;
+        size: 5;
+        color: #000;
+    }
+    .entete  h1 {
+        font-size: 1.2rem;
+    }
+    ul {
+        flex-direction: column;
+        position: absolute;
+        background-color: rgb(255, 255, 255, 0.8);
+        top: 0;
+        right: 0;
+        left: -1500px;
+        width: 100%;
+        height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        backdrop-filter: blur(10px);
+    }
+    ul li {
+        margin: 20px 0;
+    }
+    a {
+        color: #000;
+        text-transform: uppercase;
+    }
+    .bouton {
+        right: -80px;
+        height: 50px;
+        background-color: #000;
+        position: relative;
+        display: flex;
+        justify-content: center;
+        margin: 0 30px;
+        align-items: center;
+        cursor: pointer;
+        z-index: 1000;
+    }
+    .bouton::after {
+        content: "";
+        position: absolute;
+        width: 35px;
+        height: 2px;
+        background-color: #000;
+        box-shadow: 0 10px 0 #000;
+        transform: translateY(-10px);
+        transition: 0.5s;
+    }
+    .bouton.active::after {
+        box-shadow: 0 0 0 #000;
+        transform: rotate(45deg);
+    }
+    .bouton::before {
+        content: "";
+        position: absolute;
+        width: 35px;
+        height: 2px;
+        background-color: #000;
+        transform: translateY(10px);
+        transition: 0.5s;
+    }
+    .bouton.active::before {
+        transform: rotate(-45deg);
+    }
+    ul.active {
+        left: -250px;
+    }
+    nav {
+        margin: auto;
+        margin-right: 400px;
+        margin-left: -100px;
+    }
+    nav ul {
+        gap: 15px;
+    }
+    nav a {
+        font-size: 0.9rem;
+    }
+    button {
+        margin-top: 5px;
+    }
+    input {
+        font-size: 0.7rem;
+    }
+    .part1 {
+        height: 505px;
+        width: 100%;
+        text-align: center;
+        font-size: 1.6rem;
+    }
+    .sous2part1 {
+        font-size: 0.8rem;
+        width: 250px;
+        height: 200px;
+    }
+    .part2 h1 {
+        font-size: 2rem;
+    }
+    
+    .part4 {
+        font-size: 1rem;
+        margin: 10px;
+        padding: 10px;
+        gap: 2px;
+    }
+    .sous1part4 h1 {
+        font-size: 2rem;
+    }
+    .sous2part4 {
+        margin-top: -150px;
+        text-align: start left;
+    }
+    .sous2part4 img{
+        margin: 10px;
+    }
+    .ligne-transition {
+        width: 60%;
+        margin-top: -110px;
+    }
+    .sous3part4 img{
+        margin: 10px;
+    }
+    .part5 {
+        padding: 20px;
+    }
+    td {
+        padding: 30px 20px;
+        font-size: 0.9rem;
+    }
+    .card {
+        margin: 70px 90px;
+        padding: 30px 20px;
+        height: 300px;
+        width: 300px;
+    }
+    .card h2 {
+        font-size: 1.4rem;
+    }
+    .note {
+         font-size: 1rem;
+    }
+    .etoile {
+        font-size: 1.8rem;
+    }
+}
+
+@media screen and (max-width: 780px) {
+    header {
+        padding: 10px;
+        height: 25%;
+        width: 120%;
+    }
+    .ligne {
+        bottom: 30px;
+        width: 500px;
+        size: 5;
+        color: #000;
+    }
+    .entete {
+        font-size: 1.2rem;
+        margin-left: 150px;
+    }
+    .bouton {
+        width: 200px;
+        left: 200px;
+        height: 50px;
+        position: relative;
+        display: flex;
+        justify-content: center;
+        margin: 0 30px;
+        align-items: center;
+        cursor: pointer;
+        z-index: 1000;
+    }
+    .bouton::after {
+        content: "";
+        position: absolute;
+        width: 40px;
+        height: 2px;
+        background-color: #fff;
+        box-shadow: 0 10px 0 #fff;
+        transform: translateY(-10px);
+        transition: 0.5s;
+    }
+    .bouton.active::after {
+        box-shadow: 0 0 0 #fff;
+        transform: rotate(45deg);
+    }
+    .bouton::before {
+        content: "";
+        position: absolute;
+        width: 40px;
+        height: 2px;
+        background-color: #fff;
+        transform: translateY(10px);
+        transition: 0.5s;
+    }
+    .bouton.active::before {
+        transform: rotate(-45deg);
+    }
+    .menu.active {
+        left: -5px;
+        width: 200px;
+        height: 200px;
+        position: fixed;
+    }
+    nav ul {
+        left: 1000px;
+        gap: 15px;
+    }
+    nav a {
+        font-size: 0.9rem;
+    }
+    button {
+        margin-top: 5px;
+    }
+    input {
+        font-size: 0.7rem;
+    }
+    .sous2part1 {
+        font-size: 0.8rem;
+        width: 250px;
+        height: 200px;
+    }
+    .part2 h1 {
+        font-size: 2rem;
+    }
+    
+    .part4 {
+        font-size: 1rem;
+        margin: 10px;
+        padding: 10px;
+        gap: 2px;
+    }
+    .sous1part4 h1 {
+        font-size: 2rem;
+    }
+    .sous2part4 {
+        margin-top: -150px;
+        text-align: start left;
+    }
+    .sous2part4 img{
+        margin: 10px;
+    }
+    .ligne-transition {
+        width: 60%;
+        margin-top: -110px;
+    }
+    .sous3part4 img{
+        margin: 10px;
+    }
+    .part5 {
+        padding: 20px;
+    }
+    td {
+        padding: 30px 20px;
+        font-size: 0.9rem;
+    }
+    .card {
+        margin: 70px 100px;
+        padding: 30px 20px;
+        height: 300px;
+        width: 300px;
+    }
+    .card h2 {
+        font-size: 1.4rem;
+    }
+    .note {
+         font-size: 1rem;
+    }
+    .etoile {
+        font-size: 1.8rem;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    body {
+        position: relative;
+    }
+    header {
+        padding: 5px 20px;
+        height: 15%;
+        width: 520px;
+    }
+    .entete {
+        font-size: 1.2rem;
+        margin-left: 20px;
+    }
+    .bouton {
+        width: 200px;
+        left: 20px;
+        height: 50px;
+        position: relative;
+        display: flex;
+        justify-content: center;
+        margin: 0 30px;
+        align-items: center;
+        cursor: pointer;
+        z-index: 100;
+    }
+    .bouton::after {
+        content: "";
+        position: absolute;
+        width: 40px;
+        height: 2px;
+        background-color: #fff;
+        box-shadow: 0 10px 0 #fff;
+        transform: translateY(-10px);
+        transition: 0.5s;
+    }
+    .bouton.active::after {
+        box-shadow: 0 0 0 #fff;
+        transform: rotate(45deg);
+    }
+    .bouton::before {
+        content: "";
+        position: absolute;
+        width: 40px;
+        height: 2px;
+        background-color: #fff;
+        transform: translateY(10px);
+        transition: 0.5s;
+    }
+    .bouton.active::before {
+        transform: rotate(-45deg);
+    }
+    .menu.active {
+        width: 200px;
+        position: fixed;
+    }
+    nav ul {
+        left: 100px;
+        gap: 15px;
+    }
+    nav a {
+        font-size: 0.9rem;
+    }
+    button {
+        margin-left: 100px;
+    }
+    button:hover {
+        transform: scale(100%);
+        color: #fff;
+    }
+    input {
+        font-size: 0.9em;
+    }
+    .entete  h1 {
+        font-size: 1rem;
+        margin: 0 120px;
+    }
+    .ligne {
+        bottom: 30px;
+        width: 100%;
+        size: 5;
+        color: #000;
+    }
+    .menu {
+        position: fixed;
+        background-color: rgb(0, 0, 0, 0.1);
+        top: 0;
+        right: 0;
+        left: -1000px;
+        width: 100%;
+        height: 30vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        backdrop-filter: blur(20px);
+    }
+    .menu li {
+        margin: 20px 0;
+    }
+    a {
+        color: #fff;
+        text-transform: uppercase;
+    }
+    hr {
+        width: 200px;
+    }
+    .accueil {
+        margin-top: 120px;
+        padding: 10px;
+    }
+    .part1 {
+        font-size: 1rem;
+        height: auto;
+    }
+    .sous2part1 {
+        height: auto;
+        margin: 40px;
+    }
+    .part4 {
+        font-size: 1rem;
+        margin: 10px;
+        padding: 20px;
+        gap: 2px;
+    }
+    .sous1part4 h1 {
+        font-size: 2rem;
+    }
+    .sous2part4 {
+        margin-top: -100px;
+        text-align: start center;
+        margin-bottom: -25px;
+    }
+    .sous2part4 img{
+        height: 150px;
+        width: 150px;
+    }
+    .sous3part4 img{
+        height: 150px;
+        width: 150px;
+    }
+    td {
+        padding: 20px 10px;
+        font-size: 0.9rem;
+    }    
+    .card {
+        padding: 20px 5px;
+        margin: 30px 40px;
+        height: 220px;
+    }
+    .card h2 {
+        font-size: 1.7rem;
+    }
+    .note {
+        font-size: 2rem;
+    }
+    .contacts {
+        margin-top: 20px;
+    }
+    .photo-partenariat img {
+        margin: 50px 30px;
+        width: 350px;
+        height: 150px;
+    }
+    .form-container {
+        margin: 0;
+        padding: 10px;
+        font-size: 1rem;
+    }
+    input {
+        width: 100%;
+    }
+    .btn input {
+        width: 100px;
+    }
+    footer {
+        font-size: 0.7rem;
+    }
+}

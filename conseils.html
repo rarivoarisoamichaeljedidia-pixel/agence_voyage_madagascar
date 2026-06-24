@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nos_conseils</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header>
+
+        <div class="entete">
+            <h1>MADAGASCAR AGENCY & TRANSPARENCY</h1>
+        </div>
+        <div class="bouton"></div>
+        <nav>
+            <ul class="menu">
+                <ol><a href="./index.html">Accueil</a></ol>
+                <ol><a href="./voyages.html">Voyages</a></ol>
+                <ol><a href="./conseils.html">Conseils</a></ol>
+                <ol><a href="./garanties.html">Garanties</a></ol>
+                <ol><a href="./contact.html">Contacts</a></ol>
+            </ul>
+        </nav>
+        
+    </header>
+    <section class="conseils" id="Conseils">
+        <div class="part4">
+            <div class="sous1part4">
+                <h1>Conseils de voyages a Madagascar</h1>
+
+                <hr width="350px" size="5" margin="10px">
+                
+                <p> "Isaio", "Lemuriens"; "Sainte Marie", "Tsingy", "Tana"... <br>
+                Ces noms sonnent a vos oreilles comme la promesse et les decouvertes possibles d'un voyages a Madagascar 
+                <br>
+                mais vous ne savez pas pour quel bout vous y prendre pour le preparer et a quoi vous attendre une fois sur place?
+                <br>
+                Plongez dans notre guide de voyage a Madagascar pour repondre a vos questions!
+                <br>
+                Nos articles organises selon differents thematiques vous racontent ce pays dans ce qu'il a de plus facinant et emblematique !
+                </p>
+
+                <hr width="30%" size="2">
+
+                <h2>Quand partir a Madagascar ?</h2>
+                <p>
+                Le climat est fortement marquee par l'omnipresence de l'Ocean Indien et par la proximite de l'Afrique. Pour visiter Madagascar, privilegiez : 
+                </p>
+        
+            </div>
+            <div class="sous2part4">
+                <img src="./photo_voyages/seche1.jpg" alt="Saison seche" width="300"  align="right">
+                <p>
+                <strong>La saison seche </strong>: d'avril a octobre <br>Les temperatures sont alors agreables, parfaite pour vous promener dans les parcs nationaux et pour profiter des plages.
+                </p>
+            </div>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <div class="sous3part4">
+                <img src="./photo_voyages/humide.jpg" alt="Saison humide" width="300"  align="left">
+                <p>
+                <strong>La saison humide</strong>: de novembre a mars <br> Elle s'accompagne de pluies abondantes qui rendent certaines regions difficiles d'acces 
+                </p>
+            </div>
+        </div>
+    </section>
+    <footer>
+        Copyright Mika - tous droits reserves @ l'agence internationale de Madagascar 
+    </footer>
+    <script>
+        var bouton = document.getElementById('btnEnvoyer');
+        bouton.addEventListener('click', function(){
+            alert('votre demande est envoye');
+        });
+    </script>
+
+    <script>
+        var bouton = document.querySelector('.bouton')
+        var menu = document.querySelector('.menu')
+        
+        bouton.onclick = function(){
+            bouton.classList.toggle('active');
+            menu.classList.toggle('active');
+        }     
+    </script>    
+</body>
+</html>

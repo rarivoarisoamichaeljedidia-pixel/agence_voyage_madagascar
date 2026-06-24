@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agence_Voyage_A_Madagascar</title>
+    <link rel="stylesheet" href="./style.css"> 
+</head>   
+<body>
+
+    <header>
+
+        <div class="entete">
+            <h1>MADAGASCAR AGENCY & TRANSPARENCY</h1>
+        </div>
+        <div class="bouton"></div>
+        <nav>
+            <ul class="menu">
+                <ol><a href="#Accueil">Accueil</a></ol>
+                <ol><a href="./voyages.html">Voyages</a></ol>
+                <ol><a href="./conseils.html">Conseils</a></ol>
+                <ol><a href="./garanties.html">Garanties</a></ol>
+                <ol><a href="./contact.html">Contacts</a></ol>
+            </ul>
+        </nav>
+        
+    </header>
+    <section class="accueil" id="Accueil">
+        <div class="part1">
+            <div class="sous1part1">
+                <h1>Un voyage a Madagascar insolite et authentique</h1>
+                <hr width="350px" size="5" margin="10px">
+                <h2>Votre voyage sur mesure a Madagascar <br>avec notre agence locale</h2>
+                <hr size="1" width="150px" color="black">
+                <p><i>Voyager avec le plaisir de confort et paisible</i></p>
+                <hr size="1" width="100px" color="black">
+                <p>Pour faire une reservation, veuillez remplir le formulaire suivant :</p>
+            </div>
+   
+            <div class="sous2part1">
+                <fieldset class="formulaire">
+                    <legend>Formulaire d'inscription</legend>
+                    <label for="nom">Nom :</label>
+                    <br>
+                    <input type="text" name="nom" id="nom">
+                    <br><br>
+                    <label for="prenom">Prenom :</label>
+                    <br>
+                    <input type="text" name="prenom" id="prenom">
+                    <br><br>
+                    <label for="email" name="email" id="email">Email :</label>
+                    <br>
+                    <input type="email" name="email">
+                    <br><br>
+                    <label for="telephone" name="telephone" id="telephone">Telephone :</label>
+                    <br>
+                    <input type="tel" name="telephone">
+                    <br><br>
+                    <label for="destination" name="destination" id="destination">Destination :</label>
+                    <br><br>
+                    <select name="ville" id="ville">
+                        <option value="">--Selectionner--</option>
+                        <option value="grandTour">Le grand tour de Madagascar</option>
+                        <option value="est">Les splendeurs de l'Est de Madagascar</option>
+                        <option value="ouest">Parenthese de l'Ouest de Madagascar</option>
+                        <option value="nord">Le Nord de Madagascar sur la prise cotiere</option>
+                        <option value="coeur">Au coeur de Madagascar</option>
+                        <option value="nordEst">L'incroyable vue du Nord Est</option>
+                        <option value="tsingy">Exploration du Tsingy de Bemaraha</option>
+                        <option value="lemuriens">Sur la piste des Lemuriens</option>
+                    </select>
+                    <br><br>
+                    <label>date de depart souhaite</label><br><br>
+                    <input type="date"><br><br>
+                    <label for="Nombre">Nombre de voyageurs</label><br><br>
+                    <input type="number" value="0">
+                </fieldset>
+                <button type="button" id="btnEnvoyer">ENVOYER</button>
+            </div>
+        </div>     
+    </section>
+    
+    <footer>
+        Copyright Mika - tous droits reserves @ l'agence internationale de Madagascar 
+    </footer>
+
+    <script>
+        var bouton = document.getElementById('btnEnvoyer');
+        bouton.addEventListener('click', function(){
+            var nom = document.getElementById('nom').value;
+            var prenom = document.getElementById('prenom').value;
+            var email = document.getElementById('email').value;
+            var phone = document.getElementById('telephone').value;
+            var destination = document.getElementById('ville').value;
+            var dateDepart = document.querySelector('input[type="date"]').value;
+            var nbVoyageurs = document.querySelector('input[type="number"]').value;
+            if (nom === "" || prenom === "" || destination === "") {
+                alert('Veuillez remplir tous les champs obligatiores')
+                return;
+            }
+            if (phone === "") {
+                alert('Veuillez enseigner votre telephone')
+                return;
+            }
+            if (dateDepart === "") {
+                alert('Veuillez choisir une date de depart')
+                return;
+            }
+            if (nbVoyageurs === "" || nbVoyageurs <= 0) {
+                alert('Veuillez indiquer le nombre de voyageurs valides')
+                return;
+            }
+            alert('Votre demande est bien envoyee!');
+            document.getElementById('nom').value = "";
+            document.getElementById('prenom').value = "";
+            document.getElementById('email').value = "";
+            document.getElementById('telephone').value = "";
+            document.getElementById('ville').value = "";
+            document.querySelector('input[type="date"]').value = "";
+            document.querySelector('input[type="number"]').value = "";
+        });
+    </script>
+
+    <script>
+        var bouton = document.querySelector('.bouton')
+        var menu = document.querySelector('.menu')
+        
+        bouton.onclick = function(){
+            bouton.classList.toggle('active');
+            menu.classList.toggle('active');
+        }     
+    </script>
+    
+</body>
+</html>

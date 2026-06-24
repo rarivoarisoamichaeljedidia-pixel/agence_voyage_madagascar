@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nos_garanties</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header>
+
+        <div class="entete">
+            <h1>MADAGASCAR AGENCY & TRANSPARENCY</h1>
+        </div>
+        <div class="bouton"></div>
+        <nav>
+            <ul class="menu">
+                <ol><a href="./index.html">Accueil</a></ol>
+                <ol><a href="./voyages.html">Voyages</a></ol>
+                <ol><a href="./conseils.html">Conseils</a></ol>
+                <ol><a href="./garanties.html">Garanties</a></ol>
+                <ol><a href="./contact.html">Contacts</a></ol>
+            </ul>
+        </nav>
+        
+    </header>
+    <section class="garanties" id="Garanties">
+        <div class="part5">
+            <h1>Nos Garanties</h1>
+            <hr width="250px" size="5" margin="10px">
+            <br>
+            <br>
+            <table>
+                <tr>
+                    <td><img src="./photo_icons/destination1.png" alt="terrain">Presence sur terrain</td>
+                    <td><img src="./photo_icons/money.png" alt="paiement">Paiement securise</td>
+                </tr>
+                <tr>
+                    <td><img src="./photo_icons/destination.png" alt="destination">Pionnier de la destination</td>
+                    <td><img src="./photo_icons/medaille.png" alt="qualite">Rapport qualite-prix</td>
+                </tr>
+            </table>
+
+            <div class="card">
+                <h2>Note de nos voyageurs</h2>
+                <div class="note">4,8/5 <span>⭐</span></div>
+                <div class="etoiles">
+                    <span class="etoile">*****</span>
+                </div>
+                <div class="avis">33 avis de voyageurs</div>
+            </div>
+  
+        </div>
+    </section>
+    <footer>
+        Copyright Mika - tous droits reserves @ l'agence internationale de Madagascar 
+    </footer>
+    <script>
+        var bouton = document.getElementById('btnEnvoyer');
+        bouton.addEventListener('click', function(){
+            alert('votre demande est envoye');
+        });
+    </script>
+
+    <script>
+        var bouton = document.querySelector('.bouton')
+        var menu = document.querySelector('.menu')
+        
+        bouton.onclick = function(){
+            bouton.classList.toggle('active');
+            menu.classList.toggle('active');
+        }     
+    </script>
+</body>
+</html>
